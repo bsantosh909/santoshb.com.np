@@ -69,7 +69,11 @@ function accentForKey(key) {
   return ACCENTS[ACCENT_ORDER[Math.abs(hash) % ACCENT_ORDER.length]]
 }
 
-const h = (type, style, children) => ({ type, props: { style, children } })
+// satori >=0.42 defaults to content-box (like browsers); the layouts were drawn border-box.
+const h = (type, style, children) => ({
+  type,
+  props: { style: { boxSizing: 'border-box', ...style }, children },
+})
 
 function bannerTree({ title, label, chip, chipColor, theme, cta = true }) {
   const t = THEMES[theme]
