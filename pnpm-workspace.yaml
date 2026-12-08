@@ -8,6 +8,13 @@ allowBuilds:
 # remark-mdx-frontmatter still pins toml ^3.0.0, which carries a prototype-
 # pollution and an uncontrolled-recursion advisory. Nothing here parses TOML
 # (remark-frontmatter defaults to YAML only and every .mdx uses ---), but the
-# override clears the alerts. toml 4 keeps the same named `parse` export.
+# override clears the alerts. toml 4/5 keep the same named `parse` export.
 overrides:
-  toml@<4.2.0: ^4.2.0
+  toml@<5.0.1: ^5.0.1
+  # Security pins for transitive deps (pnpm audit / dependabot):
+  # workbox-build > glob (+ its minimatch), eslint > minimatch,
+  # @tailwindcss/typography > postcss-selector-parser, satori > fflate.
+  glob@<14.0.6: ^14.0.6
+  minimatch@>=10 <11.0.10: ^11.0.10
+  postcss-selector-parser@<6.1.5: ^6.1.5
+  fflate@<0.7.5: ^0.7.5
