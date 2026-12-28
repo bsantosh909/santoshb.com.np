@@ -5,7 +5,7 @@ subtitle: Dynamic IP and success!
 author: bsantosh909
 banner: supercell-api.png
 created: 2020-03-07
-updated: 2026-09-10
+updated: 2026-12-28
 summary: >
   The official Supercell games API ties every API key to an IP address, which rules it out for hobby projects on free hosting where the IP keeps changing.
   There are two ways around it — a free proxy, or a service that re-issues your key on the fly.
@@ -59,6 +59,21 @@ Lots of the people using the API are using it personally for hobby projects and 
 There are two ways around it. One is a proxy, which is about five minutes of
 work. The other is the service I built, which re-issues your key whenever your
 IP changes.
+
+## How to get a Supercell API key
+
+Each game has its own developer portal, and a key from one does not work for the others:
+
+- Clash of Clans: [developer.clashofclans.com](https://developer.clashofclans.com)
+- Clash Royale: [developer.clashroyale.com](https://developer.clashroyale.com)
+- Brawl Stars: [developer.brawlstars.com](https://developer.brawlstars.com)
+
+Register on the portal for your game, open `My Account`, and choose
+`Create New Key`. Give it a name and description, then list the IP addresses
+allowed to use it. The portal gives you a token, which you send with every
+request as an `Authorization: Bearer <token>` header.
+
+That IP list is where the trouble starts if your address keeps changing.
 
 ## The easy way: use a proxy
 
