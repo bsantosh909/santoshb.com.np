@@ -3,7 +3,10 @@ export interface CreatorCode {
   code: string
   linkLabel?: string
   linkUrl?: string
-  /** Still listed as active in September 2026; absent means unconfirmed. */
+  /**
+   * Accepted by the Supercell Store on 2026-12-28; absent means it was rejected.
+   * Re-check with `node scripts/check-creator-codes.mjs`.
+   */
   verified?: boolean
 }
 
@@ -13,7 +16,6 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
     code: 'Galadon',
     linkLabel: 'Youtube',
     linkUrl: 'https://www.youtube.com/channel/UC2l8G7UE41Vaby59Dfg6r3w',
-    verified: true,
   },
   {
     creator: 'Judo Sloth Gaming',
@@ -83,7 +85,6 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
     code: 'ClashJo',
     linkLabel: 'Youtube',
     linkUrl: 'https://www.youtube.com/channel/UCH6dFAKXrH-gj1cvoHJJUgA',
-    verified: true,
   },
   {
     creator: 'Clash Champs',
@@ -139,14 +140,12 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
     code: 'Owl',
     linkLabel: 'Youtube',
     linkUrl: 'https://www.youtube.com/channel/UC1JMtDYXrksz0kTA33o7iEA',
-    verified: true,
   },
   {
     creator: 'Nickatnyte',
     code: 'Nyte',
     linkLabel: 'Youtube',
     linkUrl: 'https://www.youtube.com/user/teachboombeach',
-    verified: true,
   },
   {
     creator: 'Molt',
@@ -223,7 +222,6 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
     code: 'Cory',
     linkLabel: 'Youtube',
     linkUrl: 'https://www.youtube.com/channel/UCr8T8FRUsvJ5MU9idLoYKlA',
-    verified: true,
   },
   {
     creator: 'Ash',
@@ -237,7 +235,6 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
     code: 'Radical',
     linkLabel: 'Youtube',
     linkUrl: 'https://www.youtube.com/channel/UCWVm1sr9CnyO3VlEdqespjg',
-    verified: true,
   },
   {
     creator: 'ChiefAvalon',
@@ -265,14 +262,12 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
     code: 'Yde',
     linkLabel: 'Youtube',
     linkUrl: 'https://www.youtube.com/channel/UCOuBW7wkRaMMjMt6huBtMLg',
-    verified: true,
   },
   {
     creator: 'CosmicDuo',
     code: 'Cosmic',
     linkLabel: 'Youtube',
     linkUrl: 'https://www.youtube.com/channel/UCFeKxkDO56h7YkC2miLDhOg',
-    verified: true,
   },
   {
     creator: 'Anon Moose',
@@ -307,7 +302,6 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
     code: 'FullFrontage',
     linkLabel: 'Youtube',
     linkUrl: 'https://www.youtube.com/channel/UCaLv5JUZKefGs8yO2V0roVg',
-    verified: true,
   },
   {
     creator: 'The Chicken',
@@ -335,7 +329,6 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
     code: 'Malcaide',
     linkLabel: 'Youtube',
     linkUrl: 'https://www.youtube.com/channel/UC2yi2ufH-0dYQCiiPkTJchQ',
-    verified: true,
   },
   {
     creator: 'SHELBI',
@@ -349,7 +342,6 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
     code: 'Soking',
     linkLabel: 'Twitch',
     linkUrl: 'https://www.twitch.tv/sokingrcq',
-    verified: true,
   },
   {
     creator: 'WithZack',
@@ -384,7 +376,6 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
     code: 'Cauemp',
     linkLabel: 'Youtube',
     linkUrl: 'https://www.youtube.com/channel/UCrRwgjaBeaB_yS5x0xHa17w',
-    verified: true,
   },
   {
     creator: 'Clash Com Nery',
@@ -441,7 +432,6 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
     code: 'LightPollux',
     linkLabel: 'Youtube',
     linkUrl: 'https://www.youtube.com/channel/UC-TL19eCXCvYjMArUwd3rxg',
-    verified: true,
   },
   {
     creator: 'Ouahleouff',
@@ -462,7 +452,6 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
     code: 'Puuki',
     linkLabel: 'Youtube',
     linkUrl: 'https://www.youtube.com/puuki',
-    verified: true,
   },
   {
     creator: 'Ark',
@@ -497,7 +486,6 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
     code: 'Romain',
     linkLabel: 'Youtube',
     linkUrl: 'https://www.youtube.com/channel/UCV3CAvUPaMZai8GxW2fqZAg',
-    verified: true,
   },
   {
     creator: 'Aurum TV',
@@ -532,7 +520,6 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
     code: 'pitbullfera',
     linkLabel: 'Youtube',
     linkUrl: 'https://www.youtube.com/user/KevinnPires242517',
-    verified: true,
   },
   {
     creator: 'Sumit007',
@@ -571,7 +558,6 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
   {
     creator: 'Big Vale',
     code: 'bigvale',
-    verified: true,
   },
   {
     creator: 'Boss LA',
@@ -598,7 +584,6 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
   {
     creator: 'Bucanero',
     code: 'bucanero',
-    verified: true,
   },
   {
     creator: 'Ciduk Warrior',
@@ -633,7 +618,6 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
   {
     creator: 'ClashTrack',
     code: 'clashtrack',
-    verified: true,
   },
   {
     creator: 'Coco',
@@ -673,12 +657,10 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
   {
     creator: 'eVe MAXI',
     code: 'maxi',
-    verified: true,
   },
   {
     creator: 'Ewelina',
     code: 'ewe',
-    verified: true,
   },
   {
     creator: 'Farmfluencers',
@@ -688,7 +670,6 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
   {
     creator: 'Fluxxy',
     code: 'fluxxy',
-    verified: true,
   },
   {
     creator: 'Havoc Gaming',
@@ -713,12 +694,10 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
   {
     creator: 'Jaso',
     code: 'jaso',
-    verified: true,
   },
   {
     creator: 'Joe McDonalds',
     code: 'joe',
-    verified: true,
   },
   {
     creator: 'Kart',
@@ -733,12 +712,10 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
   {
     creator: 'Ladyb',
     code: 'ladyb',
-    verified: true,
   },
   {
     creator: 'Landi',
     code: 'landi',
-    verified: true,
   },
   {
     creator: 'M1CHA3L',
@@ -778,12 +755,10 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
   {
     creator: 'Noobs iMTV',
     code: 'noobs',
-    verified: true,
   },
   {
     creator: 'NotErikuh',
     code: 'erikuh',
-    verified: true,
   },
   {
     creator: 'OG',
@@ -798,7 +773,6 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
   {
     creator: 'Optimus Prime',
     code: 'optimus',
-    verified: true,
   },
   {
     creator: 'Oynamak Laz\u0131m',
@@ -808,7 +782,6 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
   {
     creator: 'Oyun Gemisi',
     code: 'oyungemisi',
-    verified: true,
   },
   {
     creator: 'Panda Casts',
@@ -949,6 +922,7 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
     code: 'Drekzenn',
     linkLabel: 'Youtube',
     linkUrl: 'https://www.youtube.com/channel/UCxIiGiwq-3r9lJ6DidcNpHg',
+    verified: true,
   },
   {
     creator: 'TheGameHuntah',
@@ -1029,15 +1003,130 @@ export const creatorCodes: ReadonlyArray<CreatorCode> = [
     linkUrl: 'https://www.youtube.com/consty',
   },
   {
-    creator: 'Spuik Gaming',
-    code: 'Spuik',
+    creator: 'Spiuk Gaming',
+    code: 'spiuk',
     linkLabel: 'Facebook',
     linkUrl: 'https://www.facebook.com/Spiuk-Gaming-230984034477465/',
+    verified: true,
   },
   {
     creator: 'Clashing Adda',
     code: 'Adda',
     linkLabel: 'Youtube',
     linkUrl: 'https://www.youtube.com/user/9476344080',
+    verified: true,
+  },
+  {
+    creator: 'R S CLASH',
+    code: 'rs',
+    verified: true,
+  },
+  {
+    creator: 'Abdod',
+    code: 'abdod',
+    verified: true,
+  },
+  {
+    creator: 'BFA',
+    code: 'bfa',
+    verified: true,
+  },
+  {
+    creator: 'BrawlReflex',
+    code: 'reflex',
+    verified: true,
+  },
+  {
+    creator: 'Chosen',
+    code: 'chosen',
+    verified: true,
+  },
+  {
+    creator: 'Croshoot',
+    code: 'croshoot',
+    verified: true,
+  },
+  {
+    creator: 'Dax',
+    code: 'dax',
+    verified: true,
+  },
+  {
+    creator: 'Destro',
+    code: 'destro',
+    verified: true,
+  },
+  {
+    creator: 'DougieD',
+    code: 'dougie',
+    verified: true,
+  },
+  {
+    creator: 'Flying Miner',
+    code: 'miner',
+    verified: true,
+  },
+  {
+    creator: 'GoDeiK',
+    code: 'godeik',
+    verified: true,
+  },
+  {
+    creator: 'Guillaume & Kim',
+    code: 'getk',
+    verified: true,
+  },
+  {
+    creator: 'Kashman',
+    code: 'kash',
+    verified: true,
+  },
+  {
+    creator: 'Kuzan',
+    code: 'kuzan',
+    verified: true,
+  },
+  {
+    creator: 'LeNain',
+    code: 'lenain',
+    verified: true,
+  },
+  {
+    creator: 'Mohamed Light',
+    code: 'molight',
+    verified: true,
+  },
+  {
+    creator: 'Periado',
+    code: 'periado',
+    verified: true,
+  },
+  {
+    creator: 'Phoebe (Hay Day)',
+    code: 'phoebe',
+    verified: true,
+  },
+  {
+    creator: 'Sunnyenough',
+    code: 'sun',
+    verified: true,
+  },
+  {
+    creator: 'SyromerB (Hay Day)',
+    code: 'syromerb',
+    verified: true,
+  },
+  {
+    creator: 'TheGrefg',
+    code: 'thegrefg',
+    verified: true,
+  },
+  {
+    creator: 'Youyou',
+    code: 'youyou',
+    verified: true,
   },
 ]
+
+export const workingCodes = creatorCodes.filter((entry) => entry.verified)
+export const pastCodes = creatorCodes.filter((entry) => !entry.verified)
